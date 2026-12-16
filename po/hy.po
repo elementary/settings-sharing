@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: sharing-plug\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-31 11:17+0000\n"
-"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"PO-Revision-Date: 2026-12-17 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "sharing/hy/>\n"
@@ -21,11 +21,11 @@ msgstr ""
 
 #: src/Plug.vala:17
 msgid "Sharing"
-msgstr "Կիսում"
+msgstr "Կիսվել"
 
 #: src/Plug.vala:18
 msgid "Configure file and media sharing"
-msgstr "Կազմաձևել ֆայլերի և մեդիայի կիսումը"
+msgstr "Կազմաձևել ֆայլերով և մեդիայով կիսվելը"
 
 #: src/Plug.vala:26
 msgid "Network Is Not Available"
