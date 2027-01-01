@@ -1,6 +1,6 @@
 Format: http://dep.debian.net/deps/dep5
-Upstream-Name: switchboard-plug-sharing
-Source: https://github.com/elementary/switchboard-plug-sharing
+Upstream-Name: io.elementary.settings.sharing
+Source: https://github.com/elementary/settings-sharing
 
 Files: *
 Copyright: 2015-2023 elementary, Inc.
